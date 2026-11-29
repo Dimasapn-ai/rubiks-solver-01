@@ -3,8 +3,8 @@
 A two-phase Rubik's Cube solver in a single dependency-free `main.ts` (Node 22), built for make.fun's "Build the best Rubik's Cube solver, 29 November 2026" bounty.
 
 ![Competition](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)
-![Rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Dimasapn-ai/rubiks-cube-solver/rank.svg)
-![Reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Dimasapn-ai/rubiks-cube-solver/reward.svg)
+![Rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Dimasapn-ai/rubiks-solver-01/rank.svg)
+![Reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/Dimasapn-ai/rubiks-solver-01/reward.svg)
 
 ## How it works
 
